@@ -15,6 +15,7 @@ chcp 65001
 Isso muda a codificação para UTF-8, permitindo exibir corretamente caracteres com acentos e símbolos.
 
 Como compilar e executar
+Primeiro adicone o caminho onde se encontra a pasta zig.exe na suas variaveis de ambiente na PATH, pronto tudo certo.
 Abra o terminal na pasta do projeto e rode:
 
 
@@ -66,4 +67,5 @@ Digite o nome da tarefa: Estudar matemática básica
 3. Remover tarefa
 4. Salvar e sair
 Escolha: 1
+
 [0] x: Estudar matemática básica
